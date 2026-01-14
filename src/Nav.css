@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+.Navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #0f172a;
+  color: white;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  width: 45px;
+  height: auto;
+}
+
+/* Search bar */
+.search-bar {
+  padding: 8px 12px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  width: 450px;
+  background-color: #3b3d41;
+  color: white;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* =====================
+   Tablet View
+   ===================== */
+@media (max-width: 900px) {
+  .search-bar {
+    width: 180px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
+
+/* =====================
+   Mobile View
+   ===================== */
+@media (max-width: 600px) {
+  .Navbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .logo {
+    margin: 0 auto;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

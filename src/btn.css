@@ -1,0 +1,10 @@
+.my-btn {
+  width: 150px;
+  height: 35px;
+  border: none;
+  border-radius: 30px;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: bolder;
+  transition: all 0.3s ease; /* smooth color change */
+}
